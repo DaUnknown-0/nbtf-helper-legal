@@ -8,7 +8,8 @@ title: Privacy Policy
 
 "Useful bot I guess" (the "bot") is a private Discord bot used by the staff of
 the Nuclear Blast Testing Facility (NBTF) Roblox community server to check
-member activity. This page explains which data the bot processes, why, and how
+member activity. Besides the NBTF server it is only on the NBTF staging server
+and the operator's private test server. This page explains which data the bot processes, why, and how
 you can have it deleted.
 
 ## Who is responsible
@@ -22,9 +23,8 @@ commands; they do not operate it.
 Staff use the bot for the monthly activity quota of the "Regular" role: it
 counts how many messages each member of that role sent in the last 30 days,
 compares the count to a threshold and shows who passed, who did not, and who is
-exempt. Staff then decide whether a member keeps the role. The bot also shows
-activity statistics for a single member and can export the results to an
-Excel file for staff.
+exempt. Staff then decide whether a member keeps the role. The bot can also export
+these quota results to an Excel file for staff.
 
 The bot is usually started once a month for the quota check and is offline the
 rest of the time.

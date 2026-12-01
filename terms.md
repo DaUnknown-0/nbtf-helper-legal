@@ -13,8 +13,9 @@ These terms apply to the Discord bot "Useful bot I guess" (the "bot"), run by
 
 The bot is a private staff tool for the Nuclear Blast Testing Facility (NBTF)
 Discord server. It checks member activity for the server's activity quota and
-shows the results to staff. It is not offered publicly and is not meant to be
-added to other servers.
+shows the results to staff. Besides the NBTF server it is only on the NBTF
+staging server and the operator's private test server. It is not offered
+publicly and is not meant to be added to other servers.
 
 ## 2. Who may use it
 
