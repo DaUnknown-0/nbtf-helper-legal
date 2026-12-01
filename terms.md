@@ -68,4 +68,7 @@ terms.
 
 ## 9. Contact
 
-Discord: **theunknown.0**, or a support ticket in the NBTF Discord server.
+Preferred: a direct message to **theunknown.0** on Discord.
+
+Alternatively: a support ticket in the NBTF Discord server or a message to any
+NBTF staff member, who will forward it.

@@ -99,11 +99,15 @@ You can ask at any time to:
 - **get a copy** of the data stored about you.
 - **have your data deleted** or corrected.
 
-To do so, message **theunknown.0** on Discord directly, or open a support
-ticket in the NBTF Discord server or message any NBTF staff member, who will
-pass the request on. The bot is usually offline, so requests are handled
-manually by the operator, normally within a few days and at the latest within
-30 days. Once an opt-out is done, the bot skips you in all future checks.
+**The recommended way is to send a direct message to theunknown.0 on
+Discord.** This reaches the operator directly and is the fastest option.
+
+If that is not possible for you, you can alternatively open a support ticket
+in the NBTF Discord server or message any NBTF staff member; they will pass
+your request on to the operator.
+
+The bot is usually offline, so requests are handled manually by the operator,
+normally within a few days and at the latest within 30 days. Once an opt-out is done, the bot skips you in all future checks.
 
 If you are in the EU/EEA or the UK you also have the right to object to the
 processing, to restrict it, and to lodge a complaint with a data protection
@@ -121,6 +125,9 @@ If this policy changes, the new version is published on this page with a new
 
 ## Contact
 
-Discord: **theunknown.0**, or a support ticket in the NBTF Discord server.
+Preferred: a direct message to **theunknown.0** on Discord.
+
+Alternatively: a support ticket in the NBTF Discord server or a message to any
+NBTF staff member, who will forward it.
 
 See also the [Terms of Service](terms).
