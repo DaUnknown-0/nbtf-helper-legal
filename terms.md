@@ -4,7 +4,7 @@ title: Terms of Service
 
 # Terms of Service for "Useful bot I guess"
 
-*Last updated: 1 December 2026*
+*Last updated: 2 December 2026*
 
 These terms apply to the Discord bot "Useful bot I guess" (the "bot"), run by
 **theunknown.0** (the "operator").

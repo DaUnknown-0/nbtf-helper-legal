@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy for "Useful bot I guess"
 
-*Last updated: 1 December 2026*
+*Last updated: 2 December 2026*
 
 "Useful bot I guess" (the "bot") is a private Discord bot used by the staff of
 the Nuclear Blast Testing Facility (NBTF) Roblox community server to check
@@ -36,16 +36,16 @@ Discord and may store the following:
 
 - **Member data:** user ID, username, display name, server join date, server
   roles and whether the account is a bot.
-- **Message metadata:** message ID, author ID, channel ID, time sent and the
-  message **length** (number of characters).
+- **Message metadata:** message ID, author ID, channel ID and time sent.
 - **Quota results:** each member's message count for the period and their
   status (passed, failed, exempt).
 - **Configuration:** IDs of the quota role, exempt members and roles, ignored
   channels, and users who opted out (see below).
 
-**Message content is not stored.** The bot reads a message's text only to
-measure its length, so that very short messages can be excluded from the
-count. The text is discarded immediately and never saved, logged or shared.
+**The bot does not read message content.** It does not have Discord's
+Message Content intent, so it never receives the text, attachments or embeds
+of members' messages. It only counts that a message was sent. All commands
+are slash commands.
 
 The bot does not collect presence or activity status, voice data, IP
 addresses, email addresses or direct messages.
